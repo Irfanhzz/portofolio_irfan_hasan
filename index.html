@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Irfan Hasan — Game Developer & Cybersecurity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">[</span>IH<span class="logo-bracket">]</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#blog">Writeups</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-grid-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span class="dot dot--green"></span> Available for opportunities
+        </div>
+        <h1 class="hero-title">
+          Irfan Hasan
+          <span class="hero-title-sub">— Game Developer</span>
+          <em class="hero-title-em">with Interest in<br>Cybersecurity</em>
+        </h1>
+        <p class="hero-subtitle">
+          Building interactive systems and exploring secure architectures.
+          Where pixels meet packets.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="https://github.com/Irfanhzz" target="_blank" rel="noopener" class="btn btn--ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+            </svg>
+            GitHub
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">12+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Game Jams</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">5+</span>
+            <span class="stat-label">CTFs</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image-frame">
+          <div class="hero-image-placeholder">
+            <div class="avatar-ring ring-1"></div>
+            <div class="avatar-ring ring-2"></div>
+            <div class="avatar-initials">IH</div>
+          </div>
+          <div class="hero-image-badge">
+            <span class="badge-icon">🎮</span>
+            <span>Game Dev</span>
+          </div>
+          <div class="hero-image-badge hero-image-badge--sec">
+            <span class="badge-icon">🔐</span>
+            <span>Security</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section class="section about" id="about">
+    <div class="container about-inner">
+      <div class="section-label">
+        <span class="label-num">01</span>
+        <span class="label-text">About</span>
+      </div>
+      <div class="about-content">
+        <h2 class="section-heading">Crafting worlds,<br><em>securing systems.</em></h2>
+        <div class="about-body">
+          <p>
+            I'm an <strong>Informatics student</strong> passionate about the intersection of
+            creative technology and security. By day I architect game mechanics and interactive
+            experiences — by night I dive into CTF challenges and reverse-engineer systems to
+            understand what lies beneath.
+          </p>
+          <p>
+            My philosophy: great software should be both <strong>engaging</strong> and
+            <strong>resilient</strong>. Whether it's designing a tight game loop or hardening
+            an authentication flow, I bring the same obsessive attention to detail to both.
+          </p>
+          <div class="about-chips">
+            <span class="chip">Unity</span>
+            <span class="chip">Godot</span>
+            <span class="chip">CTF Player</span>
+            <span class="chip">Informatics '26</span>
+            <span class="chip">Open Source</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SKILLS ░░ -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">02</span>
+        <span class="label-text">Skills</span>
+      </div>
+      <h2 class="section-heading">What I work with</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <div class="skill-icon skill-icon--game">🎮</div>
+            <h3>Game Development</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-dot"></span>Unity (C#)</li>
+            <li><span class="skill-dot"></span>Godot (GDScript)</li>
+            <li><span class="skill-dot"></span>Game Design Patterns</li>
+            <li><span class="skill-dot"></span>Physics & Collision Systems</li>
+            <li><span class="skill-dot"></span>2D / 3D Rendering</li>
+            <li><span class="skill-dot"></span>Shader Programming</li>
+            <li><span class="skill-dot"></span>Level Design</li>
+          </ul>
+          <div class="skill-badges">
+            <span class="badge">Unity</span>
+            <span class="badge">Godot</span>
+            <span class="badge">Blender</span>
+            <span class="badge">Aseprite</span>
+          </div>
+        </div>
+
+        <div class="skill-card skill-card--accent">
+          <div class="skill-card-header">
+            <div class="skill-icon skill-icon--sec">🔐</div>
+            <h3>Cybersecurity</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-dot"></span>CTF Competitions</li>
+            <li><span class="skill-dot"></span>Web Application Security</li>
+            <li><span class="skill-dot"></span>Binary Exploitation</li>
+            <li><span class="skill-dot"></span>Reverse Engineering</li>
+            <li><span class="skill-dot"></span>Network Analysis</li>
+            <li><span class="skill-dot"></span>Cryptography</li>
+            <li><span class="skill-dot"></span>OSINT</li>
+          </ul>
+          <div class="skill-badges">
+            <span class="badge">Kali Linux</span>
+            <span class="badge">Burp Suite</span>
+            <span class="badge">Wireshark</span>
+            <span class="badge">GDB</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <div class="skill-icon skill-icon--prog">💻</div>
+            <h3>Programming</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-dot"></span>Python</li>
+            <li><span class="skill-dot"></span>C / C++</li>
+            <li><span class="skill-dot"></span>C# (Unity)</li>
+            <li><span class="skill-dot"></span>JavaScript / TypeScript</li>
+            <li><span class="skill-dot"></span>GDScript</li>
+            <li><span class="skill-dot"></span>Bash / Shell Scripting</li>
+            <li><span class="skill-dot"></span>SQL & Databases</li>
+          </ul>
+          <div class="skill-badges">
+            <span class="badge">Python</span>
+            <span class="badge">C++</span>
+            <span class="badge">Git</span>
+            <span class="badge">Linux</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJECTS ░░ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">03</span>
+        <span class="label-text">Projects</span>
+      </div>
+      <h2 class="section-heading">Things I've built</h2>
+
+      <!-- Game Dev Projects -->
+      <div class="projects-category">
+        <div class="projects-category-header">
+          <div class="category-line"></div>
+          <span class="category-title">🎮 Game Development</span>
+          <div class="category-line"></div>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-card-top">
+              <div class="project-icon">🌌</div>
+              <div class="project-links">
+                <a href="#" class="icon-link" title="GitHub">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                </a>
+                <a href="#" class="icon-link" title="Live Demo">↗</a>
+              </div>
+            </div>
+            <h4 class="project-title">Void Drift</h4>
+            <p class="project-desc">A 2D space roguelite with procedurally generated environments and adaptive enemy AI.
+              Built for a 48-hour game jam — placed top 10.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Unity</span>
+              <span class="stack-tag">C#</span>
+              <span class="stack-tag">Procedural Gen</span>
+            </div>
+            <a href="#" class="btn btn--sm btn--ghost">View Project →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-top">
+              <div class="project-icon">🌿</div>
+              <div class="project-links">
+                <a href="#" class="icon-link" title="GitHub">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                </a>
+                <a href="#" class="icon-link" title="Live Demo">↗</a>
+              </div>
+            </div>
+            <h4 class="project-title">Seedkeeper</h4>
+            <p class="project-desc">A cozy top-down farming RPG with seasons and NPC relationship systems. Custom
+              tilemap editor built from scratch in Godot 4.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Godot 4</span>
+              <span class="stack-tag">GDScript</span>
+              <span class="stack-tag">Tilemap</span>
+            </div>
+            <a href="#" class="btn btn--sm btn--ghost">View Project →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-top">
+              <div class="project-icon">⚡</div>
+              <div class="project-links">
+                <a href="#" class="icon-link" title="GitHub">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                </a>
+                <a href="#" class="icon-link" title="Live Demo">↗</a>
+              </div>
+            </div>
+            <h4 class="project-title">Neon Circuit</h4>
+            <p class="project-desc">A fast-paced puzzle platformer with electricity-based mechanics. Custom shader for
+              glowing neon aesthetics, playable in browser via WebGL.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Unity</span>
+              <span class="stack-tag">HLSL Shaders</span>
+              <span class="stack-tag">WebGL</span>
+            </div>
+            <a href="#" class="btn btn--sm btn--ghost">View Project →</a>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Cybersecurity Projects -->
+      <div class="projects-category">
+        <div class="projects-category-header">
+          <div class="category-line"></div>
+          <span class="category-title">🔐 Cybersecurity</span>
+          <div class="category-line"></div>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card project-card--sec">
+            <div class="project-card-top">
+              <div class="project-icon">🕵️</div>
+              <div class="project-links">
+                <a href="#" class="icon-link" title="GitHub">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                </a>
+                <a href="#" class="icon-link" title="Writeup">↗</a>
+              </div>
+            </div>
+            <h4 class="project-title">CTF Writeup Archive</h4>
+            <p class="project-desc">A structured repository of CTF solutions across web, binary, crypto and forensics
+              categories. Includes detailed methodologies and tooling notes.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">pwntools</span>
+              <span class="stack-tag">Markdown</span>
+            </div>
+            <a href="#" class="btn btn--sm btn--ghost">View Project →</a>
+          </article>
+
+          <article class="project-card project-card--sec">
+            <div class="project-card-top">
+              <div class="project-icon">🔍</div>
+              <div class="project-links">
+                <a href="#" class="icon-link" title="GitHub">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h4 class="project-title">NetScan Toolkit</h4>
+            <p class="project-desc">A Python-based network scanning and enumeration utility built for learning.
+              Automates common recon tasks with a clean CLI and JSON output for parsing.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Scapy</span>
+              <span class="stack-tag">Nmap API</span>
+            </div>
+            <a href="#" class="btn btn--sm btn--ghost">View Project →</a>
+          </article>
+
+          <article class="project-card project-card--sec">
+            <div class="project-card-top">
+              <div class="project-icon">🛡️</div>
+              <div class="project-links">
+                <a href="#" class="icon-link" title="GitHub">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h4 class="project-title">VulnLab Notes</h4>
+            <p class="project-desc">Personal knowledge base from TryHackMe and HackTheBox labs. Structured documentation
+              of exploits, tools, and methodology for OWASP Top 10 vulnerabilities.</p>
+            <div class="project-stack">
+              <span class="stack-tag">OWASP</span>
+              <span class="stack-tag">Burp Suite</span>
+              <span class="stack-tag">Linux</span>
+            </div>
+            <a href="#" class="btn btn--sm btn--ghost">View Project →</a>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ INTERSECTION ░░ -->
+  <section class="section intersection" id="intersection">
+    <div class="container">
+      <div class="intersection-header">
+        <div class="section-label">
+          <span class="label-num">04</span>
+          <span class="label-text">Intersection</span>
+        </div>
+        <h2 class="section-heading">Game <span class="text-x">×</span> Cybersecurity</h2>
+        <p class="intersection-desc">Where both worlds collide — projects that live at the edge of gameplay and security
+          engineering.</p>
+      </div>
+      <div class="intersection-grid">
+
+        <article class="intersection-card">
+          <div class="intersection-card-glow"></div>
+          <div class="intersection-tag">
+            <span>🎮</span><span>+</span><span>🔐</span>
+          </div>
+          <h4>HackQuest</h4>
+          <p>A cybersecurity learning game where players solve real hacking puzzles inside a narrative-driven adventure.
+            Bridges CTF mechanics with story-driven game design to make security education engaging.</p>
+          <div class="project-stack">
+            <span class="stack-tag">Unity</span>
+            <span class="stack-tag">C#</span>
+            <span class="stack-tag">WebGL</span>
+            <span class="stack-tag">Web Security</span>
+          </div>
+          <a href="#" class="btn btn--primary btn--sm">View Project →</a>
+        </article>
+
+        <article class="intersection-card">
+          <div class="intersection-card-glow"></div>
+          <div class="intersection-tag">
+            <span>🎮</span><span>+</span><span>🔐</span>
+          </div>
+          <h4>SecureAuth Demo</h4>
+          <p>Multiplayer game server with hardened authentication: JWT sessions, rate limiting, and input sanitization.
+            Built to demonstrate secure multiplayer architecture patterns for game developers.</p>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">WebSockets</span>
+            <span class="stack-tag">JWT</span>
+            <span class="stack-tag">Godot</span>
+          </div>
+          <a href="#" class="btn btn--primary btn--sm">View Project →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ EXPERIENCE ░░ -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">05</span>
+        <span class="label-text">Experience & Learning</span>
+      </div>
+      <h2 class="section-heading">The journey so far</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-type timeline-type--edu">Education</span>
+              <span class="timeline-date">2023 — Present</span>
+            </div>
+            <h4>B.Sc. Informatics</h4>
+            <p>Currently pursuing a degree in Informatics with electives in Computer Networks, Software Engineering, and
+              Operating Systems. Dean's List recognition.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker timeline-marker--sec"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-type timeline-type--ctf">CTF</span>
+              <span class="timeline-date">2024</span>
+            </div>
+            <h4>PicoCTF — Top 500</h4>
+            <p>Competed in PicoCTF, placing in the top 500 globally. Solved challenges in binary exploitation,
+              cryptography, and web security.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker timeline-marker--game"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-type timeline-type--jam">Game Jam</span>
+              <span class="timeline-date">2024</span>
+            </div>
+            <h4>GMTK Game Jam — Top 10%</h4>
+            <p>Shipped Void Drift in 48 hours solo. Received praise for procedural generation systems and game feel.
+              Rated in top 10% of 7,000+ submissions.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker timeline-marker--sec"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-type timeline-type--course">Course</span>
+              <span class="timeline-date">2024</span>
+            </div>
+            <h4>TryHackMe — Top 5% (Pre-Security Path)</h4>
+            <p>Completed the Pre-Security and Jr. Penetration Tester paths on TryHackMe. Consistently rated top 5% on
+              platform leaderboard.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker timeline-marker--game"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-type timeline-type--course">Course</span>
+              <span class="timeline-date">2023</span>
+            </div>
+            <h4>Unity Learn — Gold Badge</h4>
+            <p>Completed Unity's official learning pathways including Game Design, Scripting, and VFX Graph. Achieved
+              Gold certification badge.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker timeline-marker--sec"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-type timeline-type--ctf">CTF</span>
+              <span class="timeline-date">2023</span>
+            </div>
+            <h4>HackTheBox — Started Labs</h4>
+            <p>Began active HackTheBox lab work. Currently working through Machines at the Easy/Medium tier with focus
+              on Linux privilege escalation.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ BLOG ░░ -->
+  <section class="section blog" id="blog">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">06</span>
+        <span class="label-text">Blog & Writeups</span>
+      </div>
+      <h2 class="section-heading">Notes from the field</h2>
+      <div class="blog-grid">
+
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            <span class="blog-tag blog-tag--sec">Writeup</span>
+            <span class="blog-date">Apr 2025</span>
+          </div>
+          <h4>Solving PicoCTF 2025: Binary Exploitation Series</h4>
+          <p>A walkthrough of 5 binary exploitation challenges including buffer overflows and ret2libc attacks.
+            Step-by-step methodology with GDB annotations.</p>
+          <a href="#" class="blog-read-more">Read writeup →</a>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            <span class="blog-tag blog-tag--game">Game Dev</span>
+            <span class="blog-date">Mar 2025</span>
+          </div>
+          <h4>Procedural Level Generation in Unity: A Practical Guide</h4>
+          <p>How I built the dungeon generator for Void Drift — covering BSP trees, corridor logic, and ensuring
+            playable layouts every time.</p>
+          <a href="#" class="blog-read-more">Read article →</a>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            <span class="blog-tag blog-tag--both">Cross-Domain</span>
+            <span class="blog-date">Feb 2025</span>
+          </div>
+          <h4>Why Every Game Developer Should Know Basic Security</h4>
+          <p>Exploring common attack surfaces in multiplayer games — from cheating and save-file tampering to DDoS
+            vulnerabilities — and how to defend against them.</p>
+          <a href="#" class="blog-read-more">Read article →</a>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            <span class="blog-tag blog-tag--sec">Writeup</span>
+            <span class="blog-date">Jan 2025</span>
+          </div>
+          <h4>HackTheBox — Lame Machine Writeup</h4>
+          <p>Full walkthrough of the classic HTB Lame machine: enumeration with Nmap, SMB exploitation using Metasploit,
+            and privilege escalation notes.</p>
+          <a href="#" class="blog-read-more">Read writeup →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section class="section contact" id="contact">
+    <div class="container contact-inner">
+      <div class="section-label">
+        <span class="label-num">07</span>
+        <span class="label-text">Contact</span>
+      </div>
+      <h2 class="section-heading">Let's connect</h2>
+      <p class="contact-subtitle">Whether you want to talk game dev, security, or just say hi — my inbox is open.</p>
+      <div class="contact-links">
+        <a href="mailto:irfanhasanz2005@gmail.com" class="contact-link">
+          <div class="contact-link-icon">✉</div>
+          <div class="contact-link-body">
+            <span class="contact-link-label">Email</span>
+            <span class="contact-link-value">irfanhasanz2005@gmail.com</span>
+          </div>
+          <span class="contact-link-arrow">→</span>
+        </a>
+        <a href="https://github.com/Irfanhzz" target="_blank" rel="noopener" class="contact-link">
+          <div class="contact-link-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+            </svg>
+          </div>
+          <div class="contact-link-body">
+            <span class="contact-link-label">GitHub</span>
+            <span class="contact-link-value">github.com/irfanhasan</span>
+          </div>
+          <span class="contact-link-arrow">→</span>
+        </a>
+        <a href="https://www.linkedin.com/in/irfan-hasan-zahrawi-656772305/" target="_blank" rel="noopener" class="contact-link">
+          <div class="contact-link-icon">in</div>
+          <div class="contact-link-body">
+            <span class="contact-link-label">LinkedIn</span>
+            <span class="contact-link-value">linkedin.com/in/irfanhasan</span>
+          </div>
+          <span class="contact-link-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo"><span class="logo-bracket">[</span>IH<span class="logo-bracket">]</span></span>
+      <span class="footer-copy">© 2025 Irfan Hasan. Designed & built by hand.</span>
+      <div class="footer-links">
+        <a href="https://github.com/Irfanhzz" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/irfan-hasan-zahrawi-656772305/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:irfanhasanz2005@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
